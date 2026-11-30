@@ -1,0 +1,454 @@
+Property_ID,Location,Property_Type,Area,Bedrooms,Bathrooms,Parking,Status,Price
+PROP-1,Pune,Villa,,2.0,3.0,3,Resale,14681.712
+PROP-2,,apartment,,1.0,,0,new,
+PROP-3,pune,apartment,1870 sqft,5.0,2.0,1,,
+PROP-4,Nashik,Flat,2325,5.0,,0,Resale,"₹28,602,150"
+PROP-5,pune,Flat,1571,3.0,3.0,2,,25591590
+PROP-6,Mumbai,Villa ,"1,960",5.0,3.0,1,new,"₹14,215,880"
+PROP-7,,Apartment,2522,,3.0,1,resale,"₹16,975,582"
+PROP-8,Pune,Independent House,2074,2.0,2.0,2,resale,
+PROP-9,Mumbai,Villa ,2339 sqft,,2.0,2,new,"₹16,646,663"
+PROP-10,Mumbai,Villa,"1,148",2.0,4.0,2,resale,"₹7,226,660"
+PROP-11,Pune,Flat,767,2.0,3.0,1,Resale,"₹13,039,000"
+PROP-12,Bangalore,apartment,3376,2.0,3.0,2,new,
+PROP-13,Pune,Apartment,,3.0,2.0,1,Resale,"₹10,491,200"
+PROP-14,Delhi,Apartment,824,4.0,2.0,2,New,"₹5,159,888"
+PROP-15,Nashik,Flat,4377 sqft,1.0,3.0,3,New,33186.414000000004
+PROP-16,Bangalore,Villa ,1771 sqft,5.0,3.0,0,Resale,"₹26,933,368"
+PROP-17,MUMBAI,Villa,883,5.0,,1,New,
+PROP-18,Bangalore,Apartment,"1,321",4.0,1.0,0,Resale,
+PROP-19,,Apartment,1685 sqft,3.0,1.0,3,new,
+PROP-20,Nashik,Independent House,3226 sqft,4.0,,2,New,56019.49
+PROP-21,,apartment,522 sqft,1.0,2.0,0,,8336340
+PROP-22,Delhi,Villa,1715,1.0,2.0,1,resale,16932.195
+PROP-23,Delhi,Villa,1277,3.0,,3,resale,10834.068000000001
+PROP-24,MUMBAI,Flat,999,5.0,,1,New,"₹10,545,444"
+PROP-25,MUMBAI,Villa,3919 sqft,1.0,,1,Resale,
+PROP-26,Nashik,apartment,2585,2.0,3.0,0,Resale,29130365
+PROP-27,Bangalore,Villa,3048,2.0,4.0,3,Resale,"₹25,353,264"
+PROP-28,Delhi,Flat,,3.0,2.0,2,Resale,"₹18,403,840"
+PROP-29,Bangalore,Independent House,"2,186",,,1,new,
+PROP-30,Delhi,apartment,777 sqft,,3.0,2,,
+PROP-31,,Apartment,,5.0,1.0,1,,"₹30,482,892"
+PROP-32,Nashik,Independent House,,,2.0,2,new,
+PROP-33,,Apartment,"2,752",2.0,,2,Resale,"₹43,836,608"
+PROP-34,Pune,Apartment,"4,202",,3.0,2,resale,38263.412000000004
+PROP-35,pune,Flat,2023,5.0,1.0,0,resale,"₹28,362,460"
+PROP-36,pune,Flat,"1,245",,,2,new,16369260
+PROP-37,Delhi,Flat,3116 sqft,3.0,3.0,0,new,38367308
+PROP-38,Nashik,Independent House,,2.0,2.0,1,,"₹55,891,236"
+PROP-39,Mumbai,Flat,,5.0,,3,New,"₹3,956,000"
+PROP-40,Nashik,apartment,"4,038",3.0,4.0,3,resale,52207.302
+PROP-41,Mumbai,Apartment,"3,456",2.0,2.0,2,Resale,
+PROP-42,Pune,Villa,,1.0,1.0,0,resale,
+PROP-43,Delhi,Villa,3130 sqft,4.0,2.0,2,Resale,"₹33,566,120"
+PROP-44,Mumbai,apartment,2442 sqft,2.0,2.0,0,Resale,"₹21,931,602"
+PROP-45,,Flat,1512,2.0,1.0,1,New,
+PROP-46,Mumbai,Independent House,960,3.0,3.0,2,New,10112640
+PROP-47,Pune,Flat,700,2.0,2.0,3,New,
+PROP-48,pune,apartment,,4.0,4.0,2,new,42383.88
+PROP-49,MUMBAI,Villa,"3,242",5.0,3.0,3,New,37672.04
+PROP-50,Mumbai,Apartment,,5.0,,1,New,45936660
+PROP-51,pune,Flat,4009 sqft,4.0,3.0,3,resale,
+PROP-52,Pune,Flat,"3,154",1.0,,1,New,28635.166
+PROP-53,Bangalore,Villa ,,5.0,,3,New,42838.054000000004
+PROP-54,Mumbai,Flat,,3.0,4.0,1,Resale,30387600
+PROP-55,Mumbai,Independent House,,2.0,3.0,0,resale,-500000
+PROP-56,Nashik,Flat,1446,2.0,3.0,2,New,"₹13,689,282"
+PROP-57,Delhi,Independent House,4255 sqft,3.0,,2,New,"₹48,289,995"
+PROP-58,,Apartment,"4,229",3.0,4.0,3,New,62407.353
+PROP-59,Delhi,Flat,,3.0,2.0,1,New,35401.476
+PROP-60,Mumbai,Independent House,809 sqft,2.0,4.0,1,Resale,6329.616
+PROP-61,Pune,Independent House,4357,3.0,3.0,2,new,53281.753000000004
+PROP-62,Nashik,Villa ,3716 sqft,2.0,3.0,0,,
+PROP-63,pune,Villa,,,2.0,3,new,"₹14,597,280"
+PROP-64,Pune,Villa ,"3,509",3.0,4.0,2,New,59305.609000000004
+PROP-65,,Flat,3922 sqft,,2.0,2,resale,68929150
+PROP-66,Nashik,Flat,4468 sqft,3.0,,2,New,"₹51,194,344"
+PROP-67,Delhi,Independent House,3959 sqft,1.0,4.0,2,new,
+PROP-68,MUMBAI,apartment,,2.0,4.0,2,new,44376.856
+PROP-69,Delhi,Apartment,3302 sqft,4.0,4.0,0,new,
+PROP-70,Nashik,apartment,,3.0,2.0,1,Resale,"₹27,180,211"
+PROP-71,Pune,Independent House,3461,2.0,3.0,2,Resale,57691409
+PROP-72,,Villa,843,2.0,4.0,2,new,
+PROP-73,Delhi,Villa,4422,2.0,2.0,2,resale,37295.148
+PROP-74,Nashik,Flat,,2.0,3.0,2,resale,51510.789000000004
+PROP-75,,Independent House,3040,2.0,1.0,0,New,
+PROP-76,Bangalore,Apartment,,3.0,,2,New,"₹52,176,689"
+PROP-77,Delhi,Independent House,2022 sqft,2.0,2.0,0,,"₹28,170,504"
+PROP-78,Pune,apartment,,2.0,4.0,3,,36882800
+PROP-79,Mumbai,Villa,3536 sqft,1.0,4.0,2,new,33234864
+PROP-80,Bangalore,Flat,610 sqft,2.0,4.0,1,New,4947100
+PROP-81,pune,Independent House,4463 sqft,5.0,,0,Resale,35895.909
+PROP-82,pune,Flat,,2.0,4.0,2,new,9271.89
+PROP-83,Bangalore,Flat,2932,1.0,2.0,0,Resale,"₹43,446,376"
+PROP-84,Nashik,Villa ,1677 sqft,4.0,2.0,1,,
+PROP-85,pune,Independent House,,2.0,3.0,2,New,11316.032000000001
+PROP-86,Nashik,Villa ,3221 sqft,2.0,,2,new,"₹41,769,928"
+PROP-87,Nashik,apartment,3376 sqft,4.0,3.0,2,New,"₹40,839,472"
+PROP-88,Mumbai,Villa ,767,5.0,1.0,1,New,7995.975
+PROP-89,pune,Villa,4174 sqft,3.0,1.0,0,resale,"₹47,850,736"
+PROP-90,Mumbai,Villa,"2,000",,1.0,3,new,15440.0
+PROP-91,Mumbai,Apartment,2709 sqft,4.0,3.0,1,new,
+PROP-92,Nashik,Independent House,2403,2.0,,1,Resale,
+PROP-93,Pune,Flat,"2,774",3.0,,3,resale,
+PROP-94,MUMBAI,apartment,"1,199",3.0,3.0,3,Resale,15816.009
+PROP-95,pune,apartment,"3,053",2.0,,0,New,"₹22,665,472"
+PROP-96,Nashik,Villa ,4320,2.0,,1,,
+PROP-97,Delhi,Flat,3760 sqft,,3.0,3,,23218000
+PROP-98,Bangalore,Flat,2110,5.0,,3,new,"₹13,138,970"
+PROP-99,Pune,Villa ,,2.0,,3,Resale,"₹58,508,032"
+PROP-100,Nashik,Villa ,757,1.0,3.0,2,resale,"₹9,093,841"
+PROP-101,MUMBAI,Flat,1978 sqft,2.0,2.0,1,resale,15537.19
+PROP-102,Pune,Flat,,3.0,2.0,2,,14557660
+PROP-103,,Apartment,"4,281",1.0,4.0,2,new,58161.666000000005
+PROP-104,Pune,Independent House,1899 sqft,5.0,2.0,0,New,
+PROP-105,Mumbai,Villa ,2465 sqft,5.0,1.0,2,New,"₹22,766,740"
+PROP-106,pune,Villa,,5.0,2.0,1,new,
+PROP-107,pune,Apartment,,,2.0,1,new,
+PROP-108,Bangalore,Apartment,473 sqft,3.0,1.0,1,resale,
+PROP-109,Pune,Villa,3497 sqft,,,1,New,
+PROP-110,,Flat,2453 sqft,4.0,3.0,3,resale,"₹36,826,889"
+PROP-111,Pune,Villa,899 sqft,4.0,4.0,0,Resale,6982533
+PROP-112,Delhi,Villa ,3228,5.0,3.0,1,new,
+PROP-113,Bangalore,Villa ,788 sqft,2.0,2.0,1,New,10265.276
+PROP-114,Delhi,Villa,,2.0,,2,,"₹33,382,692"
+PROP-115,Nashik,Villa,1222,2.0,3.0,0,new,"₹19,168,292"
+PROP-116,Delhi,Apartment,4255 sqft,2.0,1.0,2,resale,35720.725
+PROP-117,Bangalore,Villa,"3,317",5.0,3.0,0,,
+PROP-118,pune,Apartment,"3,087",4.0,2.0,1,resale,"₹21,133,602"
+PROP-119,Nashik,Apartment,1760,1.0,,2,new,"₹11,931,040"
+PROP-120,pune,Villa ,1618,5.0,2.0,1,resale,22221.612
+PROP-121,Mumbai,Apartment,1819,2.0,2.0,1,new,19983.534
+PROP-122,pune,Villa,,2.0,1.0,1,,23730525
+PROP-123,Bangalore,Villa,,2.0,1.0,3,,9646.98
+PROP-124,,Villa,1684 sqft,1.0,2.0,1,resale,30116.656
+PROP-125,MUMBAI,Independent House,,2.0,3.0,0,resale,
+PROP-126,Pune,Villa,"2,595",2.0,2.0,0,,36991725
+PROP-127,Bangalore,Flat,,,,3,,64310001
+PROP-128,Delhi,Villa ,,5.0,4.0,1,Resale,"₹14,844,844"
+PROP-129,Bangalore,Villa ,464,,4.0,2,,4000.1440000000002
+PROP-130,pune,Flat,"1,692",2.0,2.0,1,New,"₹16,258,428"
+PROP-131,Nashik,Independent House,1645 sqft,3.0,1.0,2,Resale,"₹10,922,800"
+PROP-132,Pune,Flat,"2,639",4.0,2.0,0,,20856.017
+PROP-133,Delhi,Villa ,"3,407",4.0,1.0,2,New,27899.923
+PROP-134,pune,Villa,"1,348",1.0,4.0,2,,24220864
+PROP-135,Delhi,Flat,"3,409",3.0,3.0,1,new,58887.066
+PROP-136,Delhi,Villa,,3.0,,2,resale,19954.765
+PROP-137,Mumbai,apartment,1057 sqft,,2.0,1,Resale,
+PROP-138,Nashik,Flat,"4,313",1.0,2.0,1,Resale,
+PROP-139,Bangalore,Apartment,3265 sqft,2.0,3.0,1,resale,
+PROP-140,Nashik,Flat,860,2.0,3.0,2,New,15365620
+PROP-141,Pune,Villa,3835 sqft,2.0,2.0,1,,23861370
+PROP-142,Mumbai,Villa ,"3,695",2.0,2.0,1,resale,
+PROP-143,pune,Independent House,,2.0,2.0,0,,32866.88
+PROP-144,Mumbai,Apartment,3020,2.0,4.0,1,New,
+PROP-145,Bangalore,Apartment,1030 sqft,5.0,3.0,1,new,6199.57
+PROP-146,Delhi,Flat,1375,,2.0,0,Resale,23667875
+PROP-147,MUMBAI,Apartment,"4,367",2.0,2.0,0,New,"₹46,364,439"
+PROP-148,MUMBAI,Villa ,1179 sqft,5.0,2.0,2,new,15352.938
+PROP-149,pune,apartment,"1,876",3.0,,0,New,"₹14,448,952"
+PROP-150,Nashik,Independent House,3635 sqft,5.0,3.0,2,resale,60868075
+PROP-151,Delhi,Flat,913,2.0,1.0,1,Resale,"₹14,121,371"
+PROP-152,MUMBAI,Independent House,,5.0,3.0,2,resale,44222.644
+PROP-153,Bangalore,apartment,,,4.0,3,resale,"₹16,981,424"
+PROP-154,Delhi,Villa ,2025 sqft,2.0,2.0,1,New,"₹14,922,225"
+PROP-155,MUMBAI,Villa ,,2.0,1.0,0,new,24709.454
+PROP-156,pune,apartment,3926 sqft,5.0,2.0,1,Resale,32519058
+PROP-157,Mumbai,Flat,3509 sqft,5.0,,0,resale,28973.813000000002
+PROP-158,Mumbai,Flat,671,,4.0,1,New,"₹11,736,461"
+PROP-159,Mumbai,Villa,1946,1.0,4.0,2,Resale,"₹16,179,044"
+PROP-160,pune,apartment,,4.0,3.0,2,New,19692.33
+PROP-161,Pune,Flat,905,2.0,4.0,1,New,
+PROP-162,,Villa ,"3,860",3.0,,1,resale,"₹49,948,400"
+PROP-163,Delhi,Villa,1563 sqft,5.0,4.0,0,Resale,
+PROP-164,Mumbai,Flat,,,2.0,2,resale,-500000
+PROP-165,MUMBAI,Flat,,3.0,2.0,0,New,7756875
+PROP-166,MUMBAI,Apartment,1935 sqft,3.0,2.0,3,New,30731670
+PROP-167,Pune,Independent House,1317 sqft,3.0,,0,Resale,20786.211
+PROP-168,Pune,Villa ,,1.0,1.0,1,New,12241.32
+PROP-169,pune,apartment,484 sqft,4.0,3.0,2,new,"₹5,732,012"
+PROP-170,Mumbai,Independent House,,2.0,4.0,1,New,
+PROP-171,Pune,Independent House,2403 sqft,2.0,,2,New,37501218
+PROP-172,Bangalore,Villa,4352 sqft,2.0,4.0,3,,77339.392
+PROP-173,MUMBAI,Independent House,"2,282",5.0,1.0,2,resale,"₹18,596,018"
+PROP-174,Mumbai,Villa,,2.0,1.0,1,new,20880000
+PROP-175,,Independent House,2493 sqft,3.0,2.0,0,new,18799.713
+PROP-176,Mumbai,Villa,,3.0,3.0,1,resale,"₹14,153,517"
+PROP-177,,Apartment,"4,299",3.0,3.0,2,,"₹34,525,269"
+PROP-178,MUMBAI,Independent House,2255,5.0,4.0,2,new,27078040
+PROP-179,Pune,Flat,2992 sqft,1.0,2.0,0,new,
+PROP-180,Delhi,Apartment,1098 sqft,5.0,3.0,2,New,16844.418
+PROP-181,,Apartment,2358,2.0,,0,resale,
+PROP-182,MUMBAI,Apartment,"1,267",4.0,4.0,2,Resale,
+PROP-183,,Apartment,918 sqft,,2.0,2,Resale,9694.08
+PROP-184,Delhi,Apartment,"2,777",5.0,3.0,1,New,"₹18,086,601"
+PROP-185,Delhi,Independent House,"4,005",2.0,1.0,1,New,25531.875
+PROP-186,pune,Flat,,5.0,4.0,1,new,-500000
+PROP-187,Mumbai,apartment,"3,851",3.0,2.0,1,new,
+PROP-188,Nashik,Flat,,4.0,,3,resale,33399380
+PROP-189,Bangalore,Apartment,2747 sqft,4.0,,2,new,43355901
+PROP-190,Nashik,apartment,"1,066",2.0,,2,new,14405924
+PROP-191,Nashik,Flat,,2.0,1.0,1,Resale,
+PROP-192,Nashik,Villa ,,3.0,2.0,1,Resale,49354994
+PROP-193,Pune,Independent House,"1,966",2.0,,2,resale,
+PROP-194,MUMBAI,Villa ,,4.0,1.0,1,resale,
+PROP-195,Nashik,Villa ,,5.0,2.0,2,resale,17600.244
+PROP-196,Mumbai,Apartment,3325,2.0,,0,,
+PROP-197,Mumbai,Flat,,1.0,,1,resale,"₹12,352,242"
+PROP-198,Delhi,Apartment,1362 sqft,,1.0,1,resale,
+PROP-199,Delhi,Apartment,"4,169",3.0,4.0,1,new,69059.485
+PROP-200,Bangalore,Apartment,,1.0,1.0,0,Resale,21864.946
+PROP-201,MUMBAI,Independent House,3893 sqft,5.0,2.0,3,resale,"₹56,456,286"
+PROP-202,Delhi,Apartment,,2.0,,2,Resale,
+PROP-203,Nashik,apartment,4153 sqft,2.0,,1,,46563436
+PROP-204,Delhi,Flat,"3,036",2.0,2.0,1,New,46912272
+PROP-205,Pune,Flat,555 sqft,1.0,4.0,2,,7307130
+PROP-206,Pune,Flat,2792 sqft,,,2,new,"₹34,243,880"
+PROP-207,Bangalore,Independent House,1431 sqft,3.0,,2,new,23883390
+PROP-208,Nashik,Flat,1576,2.0,1.0,2,,11597784
+PROP-209,pune,Independent House,888 sqft,2.0,1.0,2,new,"₹7,390,824"
+PROP-210,,Apartment,,2.0,3.0,2,New,"₹15,680,450"
+PROP-211,Delhi,Independent House,,2.0,2.0,1,New,"₹42,049,935"
+PROP-212,Pune,Apartment,"3,151",4.0,3.0,3,,48191394
+PROP-213,pune,Apartment,1098 sqft,1.0,4.0,0,,"₹15,973,704"
+PROP-214,Mumbai,Villa,1335,4.0,2.0,1,New,"₹15,990,630"
+PROP-215,,Villa,1546,4.0,,3,new,
+PROP-216,Delhi,Villa ,,3.0,2.0,1,Resale,49458.746
+PROP-217,Mumbai,Villa ,"4,389",2.0,2.0,2,resale,
+PROP-218,Delhi,Villa ,"4,066",4.0,4.0,0,,
+PROP-219,MUMBAI,Independent House,2208,,2.0,0,,20472.576
+PROP-220,pune,Villa ,"2,853",5.0,1.0,0,Resale,36273.042
+PROP-221,MUMBAI,Villa,2208,3.0,,1,new,"₹19,973,568"
+PROP-222,Mumbai,Apartment,"3,642",1.0,,1,Resale,
+PROP-223,Bangalore,Villa ,2774,5.0,2.0,3,Resale,"₹31,257,432"
+PROP-224,pune,Flat,871,5.0,,2,new,13230.49
+PROP-225,Pune,apartment,,1.0,2.0,2,New,11637769
+PROP-226,MUMBAI,Villa ,,3.0,4.0,0,new,20282112
+PROP-227,Pune,apartment,"3,086",2.0,3.0,0,,47626238
+PROP-228,Pune,Apartment,,2.0,3.0,2,new,30328.684
+PROP-229,Delhi,Apartment,"1,749",,4.0,0,resale,20402.085
+PROP-230,,Flat,3302,4.0,4.0,0,New,"₹44,401,994"
+PROP-231,Nashik,Apartment,645,5.0,2.0,1,New,"₹3,979,650"
+PROP-232,Pune,Flat,3415,3.0,1.0,0,New,41126.845
+PROP-233,MUMBAI,Flat,,3.0,,1,Resale,
+PROP-234,MUMBAI,Villa,,,,0,,"₹7,592,929"
+PROP-235,,Independent House,"2,817",,2.0,0,new,38959.11
+PROP-236,MUMBAI,Villa ,3363 sqft,3.0,,0,New,
+PROP-237,Pune,Flat,696 sqft,,3.0,1,resale,6598776
+PROP-238,MUMBAI,Independent House,,2.0,4.0,0,Resale,"₹17,366,792"
+PROP-239,Delhi,apartment,4204 sqft,5.0,2.0,0,new,
+PROP-240,pune,Villa ,1122,2.0,3.0,0,New,"₹19,346,646"
+PROP-241,Nashik,Independent House,517,,,3,resale,7005.35
+PROP-242,Mumbai,Independent House,,3.0,2.0,2,,
+PROP-243,Pune,apartment,"2,530",4.0,1.0,0,resale,
+PROP-244,Bangalore,apartment,1244 sqft,3.0,4.0,3,resale,
+PROP-245,Pune,Flat,897 sqft,2.0,2.0,0,New,15392520
+PROP-246,Bangalore,Apartment,2806,3.0,2.0,3,resale,
+PROP-247,Bangalore,Flat,"2,059",,2.0,1,Resale,15769.881000000001
+PROP-248,pune,Flat,3058,2.0,2.0,3,,
+PROP-249,Bangalore,Villa,"3,477",2.0,2.0,1,new,
+PROP-250,,apartment,"1,030",1.0,2.0,1,New,"₹6,394,240"
+PROP-251,MUMBAI,apartment,3232,,2.0,2,New,19905888
+PROP-252,pune,Villa,3804 sqft,2.0,1.0,0,new,23904.336
+PROP-253,MUMBAI,Villa ,"2,303",,2.0,1,resale,32331817
+PROP-254,pune,Flat,"3,840",,1.0,1,,45223680
+PROP-255,Bangalore,Flat,1055 sqft,4.0,3.0,0,Resale,
+PROP-256,Mumbai,Villa,,2.0,2.0,2,,
+PROP-257,Nashik,Independent House,"4,494",4.0,3.0,3,resale,65756.208
+PROP-258,Pune,Villa ,"1,716",2.0,3.0,2,,15653.352
+PROP-259,Pune,apartment,1631 sqft,,,1,,12729.955
+PROP-260,Nashik,Independent House,,3.0,1.0,1,New,
+PROP-261,pune,Villa ,617,1.0,3.0,1,New,
+PROP-262,Pune,Apartment,"1,892",2.0,2.0,1,,"₹31,817,764"
+PROP-263,pune,Villa,4356 sqft,5.0,4.0,0,new,"₹32,273,604"
+PROP-264,MUMBAI,Villa,,5.0,3.0,0,new,7989.912
+PROP-265,Nashik,Villa ,,4.0,4.0,1,Resale,32108.445
+PROP-266,Bangalore,Independent House,"1,005",2.0,2.0,3,resale,"₹12,884,100"
+PROP-267,Mumbai,Villa,,4.0,4.0,2,new,
+PROP-268,,apartment,,,1.0,3,New,
+PROP-269,pune,Villa,812,2.0,4.0,3,,6742.036
+PROP-270,Nashik,apartment,669,,4.0,2,New,8317677
+PROP-271,Mumbai,Independent House,674,3.0,4.0,2,new,7027124
+PROP-272,Pune,Flat,947 sqft,2.0,4.0,2,resale,"₹14,752,366"
+PROP-273,Nashik,Independent House,"1,365",1.0,3.0,3,Resale,23300550
+PROP-274,Nashik,Villa ,725,2.0,2.0,1,New,
+PROP-275,,apartment,550,2.0,2.0,2,resale,"₹7,857,850"
+PROP-276,pune,Villa ,,2.0,3.0,1,New,"₹37,514,841"
+PROP-277,Bangalore,Villa,1030 sqft,,3.0,1,new,17274130
+PROP-278,,Independent House,"4,378",5.0,3.0,2,New,
+PROP-279,Nashik,Apartment,"2,157",,1.0,3,resale,27954720
+PROP-280,Pune,Flat,,1.0,2.0,1,resale,
+PROP-281,Nashik,Independent House,1584 sqft,4.0,,3,resale,9740016
+PROP-282,Nashik,Independent House,"1,164",,,1,new,19492.344
+PROP-283,Mumbai,Flat,,5.0,3.0,3,Resale,52705.328
+PROP-284,MUMBAI,Villa ,980,5.0,1.0,0,New,"₹17,083,360"
+PROP-285,Mumbai,apartment,,4.0,2.0,2,Resale,10605819
+PROP-286,Delhi,apartment,4135,1.0,4.0,1,New,36594750
+PROP-287,,Independent House,3918,2.0,2.0,0,resale,
+PROP-288,Bangalore,Villa,995,,3.0,2,new,"₹16,360,785"
+PROP-289,Delhi,Villa ,1274 sqft,2.0,4.0,0,New,"₹11,026,470"
+PROP-290,Pune,Independent House,,2.0,2.0,1,,
+PROP-291,,Villa ,"1,228",4.0,4.0,3,Resale,11541972
+PROP-292,Delhi,Apartment,2247,2.0,4.0,1,New,29219988
+PROP-293,Pune,Villa ,"2,492",1.0,2.0,1,new,
+PROP-294,Mumbai,Villa,"3,330",2.0,4.0,3,Resale,39503.79
+PROP-295,Pune,Villa ,2085,,2.0,2,New,33641475
+PROP-296,pune,Villa,"1,834",1.0,2.0,1,,23665.936
+PROP-297,Pune,Villa,,2.0,4.0,3,New,71435.98
+PROP-298,Delhi,Villa ,4468,,2.0,1,New,31986412
+PROP-299,Bangalore,Flat,595,5.0,3.0,1,Resale,8410920
+PROP-300,Pune,Villa,,1.0,4.0,2,New,
+PROP-301,Nashik,apartment,,2.0,1.0,2,New,43677.48
+PROP-302,MUMBAI,apartment,1890,3.0,2.0,0,,17335080
+PROP-303,Pune,Apartment,1380 sqft,1.0,1.0,0,Resale,
+PROP-304,Pune,Independent House,"1,189",3.0,2.0,1,,
+PROP-305,Mumbai,Flat,2410,2.0,2.0,3,Resale,
+PROP-306,Bangalore,apartment,"3,338",4.0,4.0,1,Resale,39548.624
+PROP-307,Mumbai,Apartment,"1,756",5.0,,3,resale,30610.592
+PROP-308,Nashik,Villa ,771 sqft,3.0,,3,Resale,7197285
+PROP-309,Nashik,Apartment,1975 sqft,,,2,New,35305100
+PROP-310,pune,Independent House,,3.0,1.0,0,new,
+PROP-311,Delhi,apartment,,1.0,2.0,1,resale,"₹15,631,224"
+PROP-312,Pune,Flat,"3,153",1.0,4.0,1,New,41184.486000000004
+PROP-313,Bangalore,Apartment,"4,229",5.0,3.0,2,New,43562929
+PROP-314,pune,Villa ,,5.0,4.0,2,,33564.328
+PROP-315,,Flat,1115 sqft,2.0,1.0,1,new,13655405
+PROP-316,pune,Independent House,,1.0,4.0,1,new,21937.389
+PROP-317,Pune,Apartment,"3,150",4.0,2.0,1,resale,
+PROP-318,Pune,apartment,520,4.0,3.0,2,,"₹6,867,640"
+PROP-319,Mumbai,Independent House,"2,123",2.0,3.0,1,new,14773.957
+PROP-320,Nashik,Villa,1513 sqft,2.0,4.0,2,New,"₹21,345,404"
+PROP-321,Pune,Villa,,4.0,1.0,3,Resale,15352632
+PROP-322,pune,Independent House,4348,4.0,4.0,2,New,"₹76,990,036"
+PROP-323,Mumbai,Villa ,,2.0,4.0,0,Resale,-500000
+PROP-324,MUMBAI,Flat,,2.0,,2,new,"₹27,373,696"
+PROP-325,MUMBAI,Independent House,,4.0,3.0,1,,-500000
+PROP-326,Pune,Independent House,1106 sqft,1.0,1.0,3,Resale,-500000
+PROP-327,MUMBAI,Villa,,1.0,,2,Resale,
+PROP-328,Mumbai,Apartment,3573 sqft,5.0,4.0,2,New,59440428
+PROP-329,,Independent House,"2,936",3.0,4.0,1,Resale,40334.768000000004
+PROP-330,Bangalore,apartment,"1,445",2.0,,1,resale,
+PROP-331,MUMBAI,Villa ,1932,4.0,,2,,"₹14,113,260"
+PROP-332,Bangalore,Villa ,2288 sqft,3.0,3.0,2,,"₹29,428,256"
+PROP-333,pune,Independent House,"2,930",2.0,1.0,2,resale,"₹30,073,520"
+PROP-334,Bangalore,Villa,,1.0,2.0,0,resale,39595.664000000004
+PROP-335,,Flat,3585,2.0,1.0,2,New,"₹54,083,310"
+PROP-336,Delhi,apartment,749,2.0,3.0,2,,"₹6,117,832"
+PROP-337,Mumbai,Independent House,"3,366",2.0,,0,New,36372.996
+PROP-338,Delhi,Flat,,5.0,2.0,2,Resale,"₹57,956,360"
+PROP-339,Mumbai,Villa,3414,4.0,,2,resale,
+PROP-340,Nashik,Villa ,"1,762",2.0,2.0,1,resale,23231.97
+PROP-341,Delhi,Independent House,647,5.0,2.0,1,Resale,-500000
+PROP-342,Bangalore,apartment,"3,784",4.0,1.0,1,new,"₹68,021,184"
+PROP-343,pune,apartment,,3.0,2.0,1,new,10019460
+PROP-344,pune,Villa,4236,3.0,4.0,3,Resale,41491620
+PROP-345,Bangalore,Apartment,,1.0,2.0,1,new,
+PROP-346,Nashik,apartment,"3,448",2.0,,2,New,
+PROP-347,,Independent House,4090,2.0,2.0,2,New,53505.380000000005
+PROP-348,Bangalore,Flat,3741,4.0,2.0,3,new,27290.595
+PROP-349,Mumbai,Flat,"2,307",1.0,3.0,0,,37677.924
+PROP-350,Pune,Flat,1229,3.0,2.0,3,resale,"₹18,613,205"
+PROP-351,pune,apartment,3208 sqft,,2.0,2,resale,29529.64
+PROP-352,Mumbai,Villa ,989 sqft,1.0,3.0,0,resale,-500000
+PROP-353,Pune,apartment,"3,358",5.0,,3,Resale,29946.644
+PROP-354,Nashik,Independent House,2433 sqft,3.0,,2,resale,
+PROP-355,,Independent House,2898,3.0,1.0,1,resale,
+PROP-356,Delhi,Apartment,1782 sqft,,2.0,2,New,17914.446
+PROP-357,Nashik,apartment,,5.0,,1,New,41372.688
+PROP-358,Bangalore,apartment,1547,4.0,2.0,2,new,
+PROP-359,Delhi,apartment,"2,053",1.0,2.0,2,Resale,27181.72
+PROP-360,pune,apartment,,3.0,4.0,1,,"₹20,618,832"
+PROP-361,Mumbai,Villa ,"3,643",2.0,4.0,3,New,59176892
+PROP-362,Mumbai,Flat,"3,736",4.0,4.0,0,New,"₹45,624,032"
+PROP-363,Bangalore,Villa,,3.0,2.0,1,new,28556.209
+PROP-364,Bangalore,Apartment,2143,1.0,4.0,0,,
+PROP-365,Pune,Villa,"3,691",3.0,1.0,1,Resale,51467304
+PROP-366,Delhi,Flat,,2.0,,1,New,12559125
+PROP-367,Delhi,Apartment,752,2.0,1.0,2,,
+PROP-368,pune,Independent House,,1.0,2.0,1,resale,"₹19,824,135"
+PROP-369,,apartment,858,5.0,1.0,1,resale,8862.282000000001
+PROP-370,Bangalore,apartment,2429,,,2,new,25890711
+PROP-371,Pune,apartment,2302 sqft,,2.0,2,,22262642
+PROP-372,MUMBAI,Villa,3082,2.0,4.0,1,Resale,
+PROP-373,Mumbai,Villa,,,4.0,2,,"₹29,073,600"
+PROP-374,pune,apartment,691,4.0,2.0,0,new,
+PROP-375,pune,Flat,4019 sqft,,4.0,2,new,"₹24,479,729"
+PROP-376,,Villa ,1768,2.0,3.0,2,New,
+PROP-377,Nashik,Villa ,971,2.0,2.0,2,New,6042533
+PROP-378,,Villa,,2.0,,3,resale,
+PROP-379,Mumbai,apartment,487,3.0,4.0,1,,5289.307
+PROP-380,Nashik,Villa,"2,759",3.0,4.0,2,new,45945.627
+PROP-381,Bangalore,Independent House,2383 sqft,2.0,4.0,2,resale,32368289
+PROP-382,Nashik,Villa,,2.0,1.0,1,Resale,"₹22,447,820"
+PROP-383,,Independent House,3292,1.0,4.0,2,,"₹24,811,804"
+PROP-384,Bangalore,Independent House,723,3.0,2.0,1,resale,8488.743
+PROP-385,Delhi,Independent House,1954 sqft,2.0,4.0,1,New,"₹31,715,374"
+PROP-386,pune,Villa ,1596,2.0,4.0,3,resale,14237.916000000001
+PROP-387,pune,Flat,,3.0,2.0,0,Resale,"₹44,075,514"
+PROP-388,Nashik,Villa,824 sqft,,1.0,1,New,13244976
+PROP-389,,apartment,,4.0,2.0,3,New,"₹14,541,213"
+PROP-390,Delhi,apartment,,4.0,2.0,3,new,34140848
+PROP-391,Bangalore,Villa,"4,067",2.0,3.0,3,resale,-500000
+PROP-392,Mumbai,Villa ,,4.0,2.0,0,new,
+PROP-393,MUMBAI,Flat,,3.0,4.0,3,Resale,
+PROP-394,Pune,Villa,,4.0,4.0,1,New,17703.224000000002
+PROP-395,MUMBAI,Independent House,1795,3.0,1.0,2,new,-500000
+PROP-396,pune,Independent House,2081,1.0,,2,,
+PROP-397,,Flat,2458,1.0,2.0,0,,"₹21,745,926"
+PROP-398,Nashik,Apartment,,2.0,1.0,2,New,29719.32
+PROP-399,pune,Villa,849,4.0,,1,Resale,12661.986
+PROP-400,Delhi,apartment,2564,2.0,2.0,3,Resale,15978.848
+PROP-401,,Apartment,793,3.0,,3,resale,"₹6,999,811"
+PROP-402,pune,Independent House,"3,052",2.0,2.0,2,,18470704
+PROP-403,Mumbai,Apartment,2769,2.0,,0,Resale,37616.865
+PROP-404,Pune,Villa,2871,3.0,,1,resale,46699686
+PROP-405,Bangalore,Independent House,4043 sqft,2.0,2.0,0,resale,72232.238
+PROP-406,Nashik,Villa ,"1,179",5.0,2.0,1,new,"₹12,462,030"
+PROP-407,pune,Flat,,3.0,1.0,2,new,12727.6
+PROP-408,,Flat,1878 sqft,1.0,4.0,2,Resale,"₹31,015,170"
+PROP-409,MUMBAI,Flat,"3,326",3.0,2.0,2,,43597.208
+PROP-410,Bangalore,Independent House,821 sqft,,2.0,0,New,"₹11,829,789"
+PROP-411,,Villa ,"2,396",4.0,4.0,2,,19862840
+PROP-412,Mumbai,Flat,"1,770",1.0,2.0,2,resale,30955.53
+PROP-413,Mumbai,Villa,"1,829",3.0,2.0,2,,"₹30,387,006"
+PROP-414,,Villa ,,5.0,,2,resale,"₹22,436,680"
+PROP-415,MUMBAI,Villa ,"1,484",,,2,new,26490884
+PROP-416,Mumbai,apartment,,3.0,4.0,2,,43542988
+PROP-417,Nashik,Independent House,1121 sqft,2.0,2.0,2,new,16132311
+PROP-418,pune,Villa,"4,424",,3.0,1,resale,33095944
+PROP-419,Bangalore,Villa,"3,147",3.0,1.0,1,Resale,"₹26,485,152"
+PROP-420,Bangalore,Villa,"2,238",1.0,3.0,1,new,16733526
+PROP-421,Delhi,Flat,2378 sqft,,,2,resale,"₹35,689,024"
+PROP-422,Delhi,Villa,"3,575",2.0,3.0,1,new,
+PROP-423,Mumbai,Independent House,,1.0,2.0,3,Resale,"₹36,048,540"
+PROP-424,MUMBAI,Villa ,1961,5.0,1.0,2,Resale,"₹23,404,535"
+PROP-425,Pune,Villa,"2,497",5.0,1.0,1,resale,"₹22,670,263"
+PROP-426,pune,Independent House,,,1.0,1,resale,"₹18,572,517"
+PROP-427,Mumbai,apartment,1119,4.0,,2,New,
+PROP-428,Nashik,Independent House,3741 sqft,5.0,,2,New,
+PROP-429,Delhi,apartment,3128,3.0,3.0,1,New,
+PROP-430,,Flat,"2,506",4.0,1.0,1,resale,
+PROP-431,Mumbai,Villa,4014,4.0,,3,new,"₹68,454,756"
+PROP-432,,apartment,2559,,2.0,0,New,
+PROP-433,Pune,Villa ,"2,335",3.0,3.0,1,new,28052690
+PROP-434,Nashik,Independent House,"2,673",5.0,1.0,2,new,27740.394
+PROP-435,Mumbai,Independent House,3054,5.0,2.0,1,New,20104482
+PROP-436,Nashik,Flat,,5.0,2.0,1,resale,"₹17,298,162"
+PROP-437,,Apartment,4213,4.0,2.0,0,Resale,61412901
+PROP-438,Mumbai,Independent House,"2,014",5.0,3.0,0,Resale,28997.572
+PROP-439,Mumbai,apartment,3405,3.0,4.0,1,new,"₹56,853,285"
+PROP-440,MUMBAI,Villa ,,3.0,3.0,1,Resale,22392.4
+PROP-441,Pune,Villa ,,2.0,,1,new,42568000
+PROP-442,Pune,apartment,2117 sqft,3.0,2.0,2,,19884.981
+PROP-443,Bangalore,Apartment,847,3.0,1.0,3,new,
+PROP-444,MUMBAI,Villa ,,,4.0,0,new,36848.194
+PROP-445,,Villa,,,2.0,3,Resale,
+PROP-446,Pune,Flat,1497,,4.0,1,New,"₹18,863,697"
+PROP-447,MUMBAI,Independent House,"3,513",4.0,3.0,2,resale,51556788
+PROP-448,Nashik,Villa ,"1,088",5.0,3.0,0,new,
+PROP-449,Nashik,apartment,1411,2.0,3.0,1,Resale,17140828
+PROP-450,Nashik,Villa,,5.0,2.0,1,resale,29932.38
+PROP-8,Pune,Independent House,2074,2.0,2.0,2,resale,
+PROP-34,Pune,Apartment,"4,202",,3.0,2,resale,38263.412000000004
+PROP-78,Pune,apartment,,2.0,4.0,3,,36882800
